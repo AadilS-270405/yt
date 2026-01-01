@@ -1,0 +1,7 @@
+.pan:hover{
+    letter-spacing: 2px;
+    color:cornflowerblue;
+}
+.pan{
+    cursor: pointer;
+}

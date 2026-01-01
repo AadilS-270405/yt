@@ -1,0 +1,11 @@
+.home{
+    display:flex;
+    height:100vh;
+}
+.side{
+    width:70%;
+    margin-left: 20px;
+}
+.nav{
+    width:20%;
+}

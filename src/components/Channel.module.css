@@ -1,0 +1,14 @@
+.channel{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.img{
+    border:2px solid grey;
+    border-radius: 50%;
+    cursor:pointer;
+}
+.img:hover{
+    transform:scale(1.05);
+}

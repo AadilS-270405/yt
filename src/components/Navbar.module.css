@@ -1,0 +1,33 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    border:0.3px solid grey;
+    padding:0px 5px;
+    align-items: center;
+}
+input{
+    width:350px;
+    height:30px;
+    border-radius: 20px;
+    background-color: rgb(232, 228, 228);
+    border: 0;
+    padding: 10px;
+}
+.nav{
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+}
+.img{
+    border:2px solid grey;
+    border-radius: 50%;
+}
+i{
+    font-size: 30px;
+}
+.h{
+    border:1px solid rgb(176, 171, 171);
+    border-radius: 20px;
+    padding: 5px;
+}

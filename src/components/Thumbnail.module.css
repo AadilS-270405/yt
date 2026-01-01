@@ -1,0 +1,7 @@
+.thh{
+    height:auto;
+    cursor: pointer;
+}
+.thh:hover{
+    transform :scale(1.05);
+}
